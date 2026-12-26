@@ -1,0 +1,58 @@
+/* Light-only theme. Loaded after globals.css so it can override the starter dark styles. */
+:root {
+  --background: #EEF3F8;
+  --foreground: #0B132B;
+  color-scheme: light;
+}
+
+html,
+body {
+  background: #EEF3F8;
+  color: #0B132B;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #EEF3F8;
+    --foreground: #0B132B;
+  }
+
+  html,
+  body {
+    background: #EEF3F8;
+    color: #0B132B;
+  }
+
+  /* Keep the starter home page on its light styles when the OS prefers dark. */
+  .dark\:bg-black {
+    background-color: unset !important;
+  }
+
+  .dark\:text-zinc-50 {
+    color: unset !important;
+  }
+
+  .dark\:text-zinc-400 {
+    color: unset !important;
+  }
+
+  .dark\:bg-white\/\[\.08\] {
+    background-color: unset !important;
+  }
+
+  .dark\:border-white\/\[\.145\] {
+    border-color: unset !important;
+  }
+
+  .dark\:hover\:bg-\[\#ccc\]:hover {
+    background-color: unset !important;
+  }
+
+  .dark\:hover\:bg-\[\#1a1a1a\]:hover {
+    background-color: unset !important;
+  }
+
+  .dark\:invert {
+    filter: none !important;
+  }
+}
